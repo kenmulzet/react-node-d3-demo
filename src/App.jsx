@@ -74,7 +74,7 @@ function App() {
   const [busy, setBusy] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
-  const [showRegression, setShowRegression] = useState(true);
+  const [showRegression, setShowRegression] = useState(false);
 
   // Compute once per dataset change; reuse for graph and equation.
   const regression = useMemo(() => linearRegression(data), [data]);
@@ -125,10 +125,6 @@ function App() {
       setLoading(false);
     }
   }
-
-  useEffect(() => {
-    loadData();
-  }, []);
 
   // --------------------------------------------------
   // ADD POINT
@@ -461,7 +457,7 @@ function App() {
             onClick={clearPlot}
             disabled={loading || busy || data.length === 0}
           >
-            Clear Plot
+            Clear Data
           </button>
 
           <button
