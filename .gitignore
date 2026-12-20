@@ -39,3 +39,8 @@ venv/
 *.pem
 *.p8
 *.key
+
+# SQLite temporary files
+*.db-shm
+*.db-wal
+*.db-journal
