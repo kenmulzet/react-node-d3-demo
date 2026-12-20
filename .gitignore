@@ -36,6 +36,7 @@ venv/
 .env
 .env.*
 !.env.example
+!.env.production
 *.pem
 *.p8
 *.key
